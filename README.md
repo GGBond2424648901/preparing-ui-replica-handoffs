@@ -35,11 +35,11 @@ An evidence-driven, bilingual Codex Skill that turns UI screenshots, design-lang
 
 ### 方式一：直接分发插件包（推荐）
 
-1. 下载仓库根目录的 [`preparing-ui-replica-handoffs-plugin.zip`](preparing-ui-replica-handoffs-plugin.zip)。
+1. [下载最新版插件 ZIP](https://github.com/GGBond2424648901/preparing-ui-replica-handoffs/releases/latest/download/preparing-ui-replica-handoffs-plugin.zip)。
 2. 解压后使用其中同时包含 `.codex-plugin/` 和 `skills/` 的 `preparing-ui-replica-handoffs` 插件目录。
 3. 将该目录加入 Codex 的本地插件市场或插件管理入口，然后在新任务中调用 Skill。
 
-直接下载地址：[preparing-ui-replica-handoffs-plugin.zip](https://github.com/GGBond2424648901/preparing-ui-replica-handoffs/raw/main/preparing-ui-replica-handoffs-plugin.zip)
+[查看最新发行说明](https://github.com/GGBond2424648901/preparing-ui-replica-handoffs/releases/latest)
 
 ### 方式二：从源码使用
 
@@ -84,7 +84,7 @@ The following pair is an early GPT-5.6 Luna Max example created before the curre
 
 ## 当前状态
 
-当前版本为 `1.0.0+codex.20260811071124`。插件包与源码同步包含前台/中台/后台共享 Shell、每个 Shell 唯一导航、固定浏览器环境评分、非基准稳定性检查和导航区域容差隔离规则。公开发行版仍可通过历史 `v1.0.0` Release 获取；仓库根目录的 ZIP 是当前可直接分发的插件包。
+当前版本为 `1.0.0+codex.20260811071124`。插件包与源码同步包含前台/中台/后台共享 Shell、每个 Shell 唯一导航、固定浏览器环境评分、非基准稳定性检查和导航区域容差隔离规则。最新发行页与仓库根目录的 ZIP 均提供当前插件包。旧版仍可从 [v1.0.0 历史发行](https://github.com/GGBond2424648901/preparing-ui-replica-handoffs/releases/tag/v1.0.0) 获取。
 
 ## 开源许可证 / License
 
